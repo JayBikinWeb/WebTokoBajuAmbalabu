@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  padding-top: 80px;
+}
+
+.navbar {
+  height: 64px;                 /* TINGGI TETAP */
+  padding: 0 !important;        /* HILANGKAN PADDING BOOTSTRAP */
+  background-color: #fff;
+  transition: 0.3s;
+}
+
+.navbar .container {
+  height: 64px;
+  display: flex;
+  align-items: center;
+}
+
+.navbar-brand {
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 64px;
+  padding: 0;
+}
+
+.nav-link {
+  font-size: 0.9rem;
+  padding: 0 14px !important;
+  line-height: 64px;            /* KUNCI POSISI TEKS */
+}
+
+/* ================= HERO ================= */
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+              url('bg1.jpg') center/cover no-repeat;
+  color: white;
+  display: flex;
+  align-items: center;
+}
+
+.page-header {
+  height: 260px;
+  background: url('bg1.jpg') center / cover no-repeat;
+  position: relative;
+}
+
+/* OVERLAY AGAR TEKS JELAS */
+.header-overlay {
+  background: rgba(0, 0, 0, 0.55);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+}
+
+.header-overlay h1 {
+  font-size: 32px;
+}
+
+.header-overlay p {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+
+/* ================= BUTTON ================= */
+.btn-custom {
+  background: #343a40;
+  color: white;
+}
+
+.btn-custom:hover {
+  background: #000;
+}
+
+/* ================= CARD ================= */
+.card {
+  transition: transform .3s, box-shadow .3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,.15);
+}
+
+.card-img-top {
+  width: 100%;
+  height: 260px;          /* tinggi seragam */
+  object-fit: cover;      /* potong otomatis tanpa gepeng */
+}
+
+
+
+/* ================= FOOTER ================= */
+footer {
+  height: 80px;                 /* tinggi tetap */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #111;
+}
+
+footer p {
+  font-size: 0.85rem;
+  margin: 0;
+}
